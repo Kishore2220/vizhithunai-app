@@ -28,7 +28,7 @@ dependencies:
   # Alerts
   flutter_tts: ^4.1.0
   flutter_local_notifications: ^17.2.3
-  vibration: ^2.0.0
+  vibration: ^3.2.1
   wakelock_plus: ^1.2.8
 
   # State / utils
