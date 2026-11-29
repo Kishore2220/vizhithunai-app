@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "604089103957",
+    "project_id": "vizhithunai-app",
+    "storage_bucket": "vizhithunai-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604089103957:android:699b95d7942dc0961286dc",
+        "android_client_info": {
+          "package_name": "com.vizhithunai.vizhithunai_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "604089103957-o8omaaptbqjig4asl099q03j543l6ple.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp76ys0_9WZuIO_MvSAY-JndcegdVfw7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "604089103957-o8omaaptbqjig4asl099q03j543l6ple.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
